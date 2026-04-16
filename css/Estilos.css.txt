@@ -1,0 +1,25 @@
+selector {
+ propiedad: valor;
+ propiedad: valor;
+
+
+
+h1 {
+  border-style: dotted;
+  border-width: 200px;
+  list-style-position: inside;
+  list-style-type: disc;
+}
+body {
+  font-family: Arial, sans-serif;
+}
+body { margin: 0; }
+h1 { color: blue; }
+p { line-height: 1.5; }
+.nav { display: flex; }
+.container { width: 80%; }
+button { background-color: green; }
+footer { text-align: center; }
+a { text-decoration: none; }
+ul { list-style: none; }
+.card { border: 1px solid #ccc; }
